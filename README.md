@@ -1,2 +1,2 @@
-# Estrutura-Html-Css
-estrutura basica de \HTML e CSS3
+# Estrutura HTML e CSS3
+Estrutura basíca de HTML e CSS3
